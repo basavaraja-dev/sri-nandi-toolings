@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://basavaraja-dev.github.io/sri-nandi-toolings/sitemap.xml
