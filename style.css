@@ -912,34 +912,37 @@ html, body {
 }
 
 
-@media (max-width: 600px) {
-    .founder-container {
-        display: flex;
-        flex-wrap: nowrap;
+
+@media (max-width: 768px) {
+    .founder-section .founder-container {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
         justify-content: center;
-        gap: 10px;
+        align-items: flex-start;
+        gap: 12px;
     }
 
-    .founder-card {
-        width: calc(50% - 5px);
+    .founder-section .founder-card {
+        flex: 0 0 calc(50% - 6px);
+        width: calc(50% - 6px);
         min-width: 0;
     }
 
-    .founder-card img {
+    .founder-section .founder-card img {
         width: 100%;
+        max-width: 180px;
         height: auto;
         aspect-ratio: 1 / 1;
         object-fit: cover;
     }
 
-    .founder-card p {
-        font-size: 14px;
-    }
-
-    .founder-card h3 {
+    .founder-section .founder-card p,
+    .founder-section .founder-card h3 {
         font-size: 15px;
     }
 }
+
 
 
 
