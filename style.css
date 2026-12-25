@@ -689,28 +689,44 @@
     padding-bottom: 15px !important;
 }
 
-.founder-section{
+.founder-section {
     text-align: center;
     padding: 30px 20px;
     background-color: white;
 }
-.founder-section img{
+
+.founder-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 130px;
+    flex-wrap: wrap;
+}
+
+.founder-card {
+    width: 180px;
+    text-align: center;
+}
+
+.founder-card img {
     width: 180px;
     height: 180px;
     object-fit: cover;
     border-radius: 50%;
+    border: 3px solid #8BC34A;
     margin-top: 5px;
 }
-.founder-section p{
+
+.founder-card p {
     font-size: 20px;
     margin: 12px 0 5px;
-    color: #183D28;
+    color: #183D2B;
 }
-.founder-section h3{
-    font-size: 22px;
+
+.founder-card h3 {
+    font-size: 18px;
     color: #252222;
     margin: 0;
-    margin-bottom: 35px;
 }
 
 .quality-image,
